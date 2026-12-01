@@ -1,5 +1,5 @@
 # API image. Build from the repo root: docker build -f backend/Dockerfile backend
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 WORKDIR /src
 # global.json is left out: the image pins its own SDK.
 COPY Directory.Build.props Maydel.slnx ./
